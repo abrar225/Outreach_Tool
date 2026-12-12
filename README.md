@@ -58,27 +58,3 @@ streamlit run app.py
 
 ---
 © 2026 FireHox Web Solutions
-<!-- [2024-09-09T11:08:39] style: improve formatting and badge alignment -->
-<!-- [2024-12-08T15:47:31] docs(readme): update project documentation and overview -->
-<!-- [2025-03-18T16:07:11] style: improve formatting and badge alignment -->
-<!-- [2025-03-20T17:46:00] style: improve formatting and badge alignment -->
-<!-- [2025-05-12T18:18:00] style: improve formatting and badge alignment -->
-<!-- [2025-08-04T11:17:30] style: improve formatting and badge alignment -->
-<!-- [2025-08-12T14:37:57] docs(readme): update project documentation and overview -->
-<!-- [2025-08-16T11:05:36] docs(readme): update project documentation and overview -->
-<!-- [2025-10-03T16:46:19] docs(readme): update project documentation and overview -->
-<!-- [2025-10-13T11:58:05] style: improve formatting and badge alignment -->
-<!-- [2025-11-07T12:43:19] style: improve formatting and badge alignment -->
-<!-- [2025-11-13T16:31:01] style: improve formatting and badge alignment -->
-<!-- [2025-12-19T11:04:19] docs(readme): update project documentation and overview -->
-<!-- [2026-01-20T19:32:37] style: improve formatting and badge alignment -->
-<!-- [2026-02-20T19:26:58] docs(readme): update project documentation and overview -->
-<!-- [2026-02-27T16:35:26] style: improve formatting and badge alignment -->
-<!-- [2026-02-27T16:06:11] style: improve formatting and badge alignment -->
-<!-- [2026-03-05T14:08:32] docs(readme): update project documentation and overview -->
-<!-- [2026-03-19T12:20:39] docs(readme): update project documentation and overview -->
-<!-- [2026-03-27T21:42:47] style: improve formatting and badge alignment -->
-<!-- [2026-05-05T11:30:30] style: improve formatting and badge alignment -->
-<!-- [2026-06-06T16:32:35] docs(readme): update project documentation and overview -->
-<!-- [2026-07-20T22:32:40] style: improve formatting and badge alignment -->
-<!-- [2026-07-24T09:26:12] docs(readme): update project documentation and overview -->
