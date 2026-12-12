@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="WhatsApp Outreach · A Streamlit workspace for managing outreach.">
+
+[Interface](app.py) · [Engine](whatsapp_engine.py)
+
 # 📱 FireHox WhatsApp Outreach Tool
 
 A professional, high-converting WhatsApp outreach automation tool designed for local business acquisition.
